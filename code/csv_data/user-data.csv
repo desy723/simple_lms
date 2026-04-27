@@ -1,0 +1,5 @@
+username,email,password,first_name,last_name
+admin,admin@mail.com,password123,Admin,LMS
+dosen1,dosen1@mail.com,password123,Ajib,Susanto
+siswa1,siswa1@mail.com,password123,Budi,Santoso
+siswa2,siswa2@mail.com,password123,Siti,Aminah

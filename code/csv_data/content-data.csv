@@ -1,0 +1,4 @@
+name,description,video_url,course_name
+Pengenalan Django,Video pengenalan framework Django,https://youtube.com/v1,Django Dasar
+Model dan ORM,Belajar database Django,https://youtube.com/v2,Django Dasar
+Iterasi Python,Materi loop pada Python,https://youtube.com/v3,Python Advanced
